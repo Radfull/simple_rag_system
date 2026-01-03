@@ -1,0 +1,52 @@
+Ask a question about Python programming,Answer,timestamp
+"how work str.strip()?
+","**Question:** how work str.strip()?
+
+
+**Answer:** The `str.strip()` function in Python is used to remove leading and trailing whitespace characters from a string.
+
+Syntax:
+```python
+str.strip([chars])
+```
+Where:
+
+* `chars` is an optional argument that specifies the characters to be removed. If not provided, whitespace characters (spaces, tabs, newlines, etc.) are removed by default.
+
+Here's how it works:
+
+1. The function takes a string as input.
+2. It iterates over the string from both ends (start and end).
+3. If it encounters a character that is in the `chars` argument (or whitespace characters if no argument is provided), it removes that character from the string.
+4. The resulting string with leading and trailing whitespace removed is returned.
+
+Example:
+```python
+word = ""   Hello, World!   ""
+
+# Remove leading and trailing whitespace
+word = word.strip()
+print(word)  # Output: ""Hello, World!""
+
+# Remove only leading whitespace
+word = ""   Hello, World!   ""
+word = word.strip("" "")
+print(word)  # Output: ""Hello, World!   ""
+
+# Remove only trailing whitespace
+word = ""   Hello, World!   ""
+word = word.strip()
+print(word)  # Output: ""   Hello, World!""
+
+# Remove both leading and trailing whitespace
+word = ""   Hello, World!   ""
+word = word.strip("" "")
+print(word)  # Output: ""Hello, World!""
+```
+Note that `str.strip()` does not modify the original string; it returns a new string with the specified characters removed.
+
+**Sources:**
+1. ’  32  >>> str(3.14159) ’ ’  3.14159  3.3 Math functions  Python has a math module that provides mos...
+2. 1. Don’t forget that most list methods modify the argument and return None. This is the opposite of ...
+3. that function and see if it is executing when it shouldn’t.  • Is a section of code producing an eff...",2025-12-24 17:13:15.230248
+what is complex function,,2026-01-01 22:06:54.151583
